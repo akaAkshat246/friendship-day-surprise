@@ -248,7 +248,7 @@ export default function MemoryGameScreen({ onGameComplete, gameCompleted }) {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Ahh...can't solve
+              Ahh...can&apos;t solve
             </motion.button>
           </motion.div>
         )}
