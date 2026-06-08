@@ -125,7 +125,7 @@ export default function MemoryGameScreen({ onGameComplete, gameCompleted }) {
               </motion.div>
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">
-                Best Friend's Memory Game
+                Best Friend&apos;s Memory Game
               </h2>
 
               <div className="text-gray-300 mb-8 space-y-3 text-left">
