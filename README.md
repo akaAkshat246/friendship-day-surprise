@@ -33,25 +33,23 @@
   <b>Developer:</b> <i>Akshat Vats</i> 🚀
 </details>
 
-<details>
-  <summary><b>🔄 Interactive Workflow</b></summary>
-  <br>
-  Curious about how the application flows from start to finish? The surprise is orchestrated through a precise sequence of screens:
+## 🔄 Interactive Workflow
 
-  ```mermaid
-  graph TD;
-      A[Intro Screen] -->|User clicks Start| B[Memory Game];
-      B -->|Match all 6 pairs| C[Secret Letter];
-      B -->|Click Can't Solve| C;
-      C -->|Read Letter & Continue| D[Grand Finale];
-      D -->|Confetti & Message| E[End of Surprise];
-  ```
+Curious about how the application flows from start to finish? The surprise is orchestrated through a precise sequence of screens:
 
-  1. **Intro Screen:** Greets the user with an animated heart and a warm message, hiding the true nature of the surprise until they click the magical "Start" button.
-  2. **Memory Game:** A customized matching game. The user must find matching pairs of friendship symbols (like 🤝, 💕, ✨). It features 3D flip animations and dynamic move tracking!
-  3. **The Secret Letter:** Once the game is successfully completed, the screen unlocks a beautifully formatted letter alongside a memorable photograph. The paragraphs fade in gently, allowing the user to absorb the emotions.
-  4. **Grand Finale Celebration:** The journey concludes with an explosive Canvas Confetti celebration, thanking the bestie for their unconditional love and support.
-</details>
+```mermaid
+graph TD;
+    A[Intro Screen] -->|User clicks Start| B[Memory Game];
+    B -->|Match all 6 pairs| C[Secret Letter];
+    B -->|Click 'Can't Solve'| C;
+    C -->|Read Letter & Continue| D[Grand Finale];
+    D -->|Confetti & Message| E[End of Surprise];
+```
+
+1. **Intro Screen:** Greets the user with an animated heart and a warm message, hiding the true nature of the surprise until they click the magical "Start" button.
+2. **Memory Game:** A customized matching game. The user must find matching pairs of friendship symbols (like 🤝, 💕, ✨). It features 3D flip animations and dynamic move tracking!
+3. **The Secret Letter:** Once the game is successfully completed, the screen unlocks a beautifully formatted letter alongside a memorable photograph. The paragraphs fade in gently, allowing the user to absorb the emotions.
+4. **Grand Finale Celebration:** The journey concludes with an explosive Canvas Confetti celebration, thanking the bestie for their unconditional love and support.
 
 <details>
   <summary><b>🎮 Detailed Feature List</b></summary>
