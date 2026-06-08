@@ -1,102 +1,83 @@
 <div align="center">
-  <h1>✨ Best Friend's Day Surprise ✨</h1>
-  <p><i>A cute, emotional, and interactive web experience crafted just for your bestie! 💛</i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Happy%20Best%20Friend's%20Day!&fontSize=50&animation=fadeIn&fontAlignY=35&desc=A%20Special%20Interactive%20Surprise%20For%20Prapti&descAlignY=55&descAlign=50" width="100%" />
+</div>
 
-  [![Made with Love](https://img.shields.io/badge/Made_with-Love-ff69b4.svg)](#)
-  [![Developer](https://img.shields.io/badge/Developer-Akshat_Vats-blue.svg)](#)
-  [![Next.js](https://img.shields.io/badge/Built_with-Next.js-black.svg)](#)
-  
+<h2 align="center">✨ A Heartfelt Journey Crafted with Code ✨</h2>
+
+<div align="center">
+  <p><i>A beautiful, emotional, and interactive web experience designed to celebrate an incredible bond! 💛</i></p>
+
+  <img src="https://img.shields.io/badge/Made_with-Love-ff69b4.svg?style=for-the-badge&logo=heart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Developer-Akshat_Vats-blue.svg?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Next.js-Black?style=for-the-badge&logo=next.js&logoColor=white" />
+</div>
+
+<br>
+
+<div align="center">
+  <marquee behavior="scroll" direction="left" scrollamount="10">
+    <font size="4">🎉 Friendship isn't a big thing, it's a million little things! 🌟 Thanks for always being there! 💖</font>
+  </marquee>
 </div>
 
 ---
 
-## 👋 Welcome!
-Looking for a unique way to celebrate your friendship? You've found it! This project is a heartfelt interactive journey featuring personalized messages, a fun memory game, a beautiful photo book, and lots of confetti! 🎉
-
-**Developer:** Akshat Vats 🚀
-
----
-
-## 🎮 What's Inside?
-Click on the sections below to see what the surprise includes!
-
-<details>
-<summary><b>1️⃣ Heartwarming Intro 💌</b></summary>
-A beautiful entrance animation that sets the perfect mood for a nostalgic journey.
+<details open>
+  <summary><b>📖 About This Project</b></summary>
+  <br>
+  This project is a unique and interactive way to celebrate Friendship. It's more than just a website; it's a nostalgic journey packed with personalized messages, beautiful animations, an engaging memory game, and a fireworks display of confetti! 🎉
+  
+  <br><br>
+  <b>Developer:</b> <i>Akshat Vats</i> 🚀
 </details>
 
 <details>
-<summary><b>2️⃣ Memory Game 🧩</b></summary>
-A fun, interactive tile-matching game! Match the friendship symbols to unlock the next chapter.
+  <summary><b>🎮 What's Inside?</b></summary>
+  <br>
+  <ul>
+    <li><b>1️⃣ Heartwarming Intro 💌:</b> A beautiful entrance animation that sets the perfect mood.</li>
+    <li><b>2️⃣ Memory Game 🧩:</b> A fun, interactive tile-matching game featuring friendship symbols.</li>
+    <li><b>3️⃣ The Secret Letter 📝:</b> A personalized, deeply emotional letter animated line-by-line next to your favorite memory.</li>
+    <li><b>4️⃣ Grand Finale Celebration 🎊:</b> A fireworks display of confetti and a sweet concluding message celebrating your incredible bond!</li>
+  </ul>
 </details>
 
 <details>
-<summary><b>3️⃣ Interactive Photo Book 📸</b></summary>
-A 3D flip-book experience showcasing your favorite memories together.
-</details>
-
-<details>
-<summary><b>4️⃣ The Secret Letter 📝</b></summary>
-A personalized, deeply emotional letter alongside your favorite picture, animated line-by-line.
-</details>
-
-<details>
-<summary><b>5️⃣ Grand Finale Celebration 🎊</b></summary>
-A fireworks of confetti and a sweet concluding message celebrating your incredible bond!
+  <summary><b>🛠️ Tech Stack</b></summary>
+  <br>
+  Built to ensure smooth animations and a flawless experience:
+  <ul>
+    <li>⚛️ <b>Next.js 15</b> – Super-fast React framework</li>
+    <li>🎨 <b>Tailwind CSS v4</b> – Gorgeous, responsive styling</li>
+    <li>🎞️ <b>Motion (Framer)</b> – Fluid, transitional UI animations</li>
+    <li>🖼️ <b>Canvas Confetti</b> – Because every celebration needs confetti!</li>
+  </ul>
 </details>
 
 ---
 
-## 🛠️ Tech Stack
-This project uses modern web technologies to ensure smooth animations and a flawless experience:
+## 🚀 Experience The Magic Locally
 
-- ⚛️ **Next.js 15** – Super-fast React framework
-- 🎨 **Tailwind CSS v4** – Gorgeous, responsive styling
-- 🎞️ **Motion (Framer Motion)** – Fluid UI animations
-- 🖼️ **Canvas Confetti** – Because every celebration needs confetti!
+Follow these steps to run the surprise locally on your computer:
 
----
-
-## 🚀 Run It Yourself!
-
-Want to see it in action? Follow these steps to run the surprise locally:
-
-### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/friendship-day-site.git
-cd friendship-day-site
-```
+# 1. Clone the repository
+git clone https://github.com/akaAkshat246/friendship-day-surprise.git
 
-### 2. Install dependencies
-```bash
+# 2. Enter the directory
+cd friendship-day-surprise
+
+# 3. Install dependencies
 npm install
-```
 
-### 3. Start the magic ✨
-```bash
+# 4. Start the magic ✨
 npm run dev
 ```
 
-### 4. Experience the surprise
-Open your browser and navigate to:
-👉 **[http://localhost:3000](http://localhost:3000)**
+Open your browser and navigate to: 👉 **[http://localhost:3000](http://localhost:3000)**
 
 ---
-
-## 💡 How to Customize for YOUR Bestie
-You can easily make this project your own:
-- **Photos:** Replace the images in `public/images/` with your own memories (e.g., `1.jpg`, `2.jpg`, `letter-image.jpg`).
-- **Messages:** Edit the text in `FinalScreen.jsx` and `LetterScreen.jsx` to reflect your own feelings.
-- **Dates & Names:** Update names and special dates to personalize the experience even further!
-
----
-
-## 💬 Let's Connect!
-Hi, I'm **Akshat Vats**, the developer behind this interactive experience. If you liked this project or want to collaborate on something amazing, feel free to reach out!
-
-- 💼 **LinkedIn:** [Akshat Vats](#)
-- 💻 **GitHub:** [Akshat Vats](https://github.com/akaAkshat246)
 
 <div align="center">
-  <p><i>Made with ❤️ by Akshat Vats</i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer&animation=fadeIn" width="100%" />
 </div>
